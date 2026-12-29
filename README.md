@@ -504,7 +504,7 @@ BlindAssist/
 ### 1. Clone the Repository
 
 bash
-git clone https://github.com/Nikita-Gupta280/BlindAssist-Lean-In
+git clone https://github.com/error404-kashishfound/BlindAssist-Dunesday
 cd BlindAssist
 
 
